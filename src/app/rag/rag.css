@@ -1,0 +1,328 @@
+.rag-shell {
+  display: grid;
+  grid-template-columns: minmax(280px, 320px) 1fr;
+  min-height: 100vh;
+  gap: 24px;
+  padding: 32px clamp(16px, 4vw, 48px);
+}
+
+.rag-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rag-panel {
+  background: var(--bg-elev);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  border: var(--border);
+  display: grid;
+  gap: 14px;
+}
+
+.rag-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rag-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.rag-link {
+  font-size: 0.85rem;
+  color: var(--accent-cool);
+}
+
+.rag-upload input[type="file"] {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.rag-upload textarea,
+.rag-upload input[type="text"],
+.rag-panel input[type="text"],
+.rag-panel input[type="date"],
+.rag-panel select {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 10px 12px;
+  background: rgba(10, 12, 18, 0.6);
+  color: var(--text);
+}
+
+.rag-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.rag-file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.rag-btn {
+  border-radius: 999px;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.rag-btn-primary {
+  background: linear-gradient(120deg, var(--accent), var(--accent-strong));
+  color: #20120b;
+}
+
+.rag-btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.rag-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rag-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rag-chip {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.rag-chip-active {
+  background: rgba(245, 138, 68, 0.2);
+  color: var(--text);
+  border-color: rgba(245, 138, 68, 0.5);
+}
+
+.rag-docs {
+  display: grid;
+  gap: 10px;
+}
+
+.rag-doc {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.rag-doc-active {
+  border-color: rgba(138, 211, 255, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(138, 211, 255, 0.4);
+}
+
+.rag-doc strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.rag-doc span {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.rag-doc small {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.rag-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rag-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.rag-header h1 {
+  font-size: 1.8rem;
+}
+
+.rag-header p {
+  color: var(--text-muted);
+}
+
+.rag-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.rag-controls label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.rag-controls select,
+.rag-controls input[type="range"] {
+  min-width: 120px;
+}
+
+.rag-content {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+}
+
+.rag-history {
+  background: var(--bg-elev);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  border: var(--border);
+  display: grid;
+  gap: 12px;
+}
+
+.rag-history-list {
+  display: grid;
+  gap: 10px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.rag-history-item {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+}
+
+.rag-history-item-active {
+  border-color: rgba(245, 138, 68, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(245, 138, 68, 0.3);
+}
+
+.rag-history-item span {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.rag-chat {
+  background: var(--bg-elev);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  border: var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rag-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.rag-message {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.rag-message.user {
+  justify-content: flex-end;
+}
+
+.rag-bubble {
+  max-width: 85%;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 18px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rag-message.user .rag-bubble {
+  background: rgba(245, 138, 68, 0.18);
+  border-color: rgba(245, 138, 68, 0.3);
+}
+
+.rag-bubble p {
+  line-height: 1.6;
+}
+
+.rag-citations {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.rag-citation {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.rag-snippet {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.rag-input {
+  display: grid;
+  gap: 10px;
+}
+
+.rag-input textarea {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  background: rgba(10, 12, 18, 0.7);
+  color: var(--text);
+}
+
+.rag-error {
+  color: #ffb0a6;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1100px) {
+  .rag-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .rag-content {
+    grid-template-columns: 1fr;
+  }
+}
